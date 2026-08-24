@@ -11,7 +11,7 @@
 - 🛠️ **Áreas de interesse:** Padrões de Projeto (GoF), Sistemas Distribuídos, Clean Code e Metodologias Ágeis
 - 💬 **Pode falar comigo sobre:**  Python, TypeScript, Docker, NestJS, Padrões GoF
 - 📫 **Como me encontrar:** 
-  - [LinkedIn](https://linkedin.com/in/SEU_USUARIO_AQUI) <!-- Lembre-se de colocar seu usuário do LinkedIn aqui -->
+  - [LinkedIn](https://linkedin.com/in/paulo-filho-59a112411)
   - [E-mail](mailto:paulo.valadao.filho@gmail.com)
 
 ---
